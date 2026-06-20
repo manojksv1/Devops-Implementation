@@ -8,6 +8,8 @@ This project showcases industry-standard tools and practices encompassing Contai
 
 ## 1. Architecture Overview & Best Practices
 
+![DevOps Architecture Diagram](architecture.png)
+
 The architecture ensures zero-downtime deployments, rapid scaling, and robust security boundaries.
 
 ### Core Principles Applied:
